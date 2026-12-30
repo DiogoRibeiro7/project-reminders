@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T20:02:19.710590+00:00",
+  "generated_at": "2026-12-30T06:37:30.450290+00:00",
   "projects": [
     {
       "id": "1030ec9e7ecd",
@@ -665,15 +665,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/adaptive-importance-sampling/actions/runs/52372456507",
-        "ci_updated_at": "2026-12-28T19:50:25+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/adaptive-importance-sampling/actions/runs/52652754530",
+        "ci_updated_at": "2026-12-30T01:16:04+00:00",
         "latest_activity_at": "2026-11-13T20:54:57+00:00",
         "latest_release": "v0.4.1",
         "latest_release_at": "2026-09-27T10:13:17+00:00",
         "latest_release_url": "https://github.com/DiogoRibeiro7/adaptive-importance-sampling/releases/tag/v0.4.1",
         "latest_tag": "v0.4.1",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/adaptive-importance-sampling/tree/v0.4.1",
-        "observed_at": "2026-12-29T20:01:45.881275+00:00"
+        "observed_at": "2026-12-30T06:37:01.990078+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.537277+00:00",
@@ -1185,7 +1185,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:11.440239+00:00"
+        "observed_at": "2026-12-30T06:37:02.552316+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.560453+00:00",
@@ -1335,15 +1335,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/ann-variable-selection-refutation/actions/runs/51267885352",
-        "ci_updated_at": "2026-12-23T06:41:48+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/ann-variable-selection-refutation/actions/runs/52652660452",
+        "ci_updated_at": "2026-12-30T01:18:05+00:00",
         "latest_activity_at": "2026-05-21T10:08:54+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:46.684011+00:00"
+        "observed_at": "2026-12-30T06:37:02.633173+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.566415+00:00",
@@ -1430,6 +1430,13 @@
       "operational": {
         "open_pull_requests": [
           {
+            "number": 149,
+            "title": "fix: respect Isolation Forest verbosity settings",
+            "draft": false,
+            "updated_at": "2026-12-30T05:00:34+00:00",
+            "url": "https://github.com/DiogoRibeiro7/anomalybench/pull/149"
+          },
+          {
             "number": 148,
             "title": "chore(deps-dev): bump hypothesis from 6.160.0 to 6.179.0",
             "draft": false,
@@ -1467,7 +1474,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/anomalybench/releases/tag/v0.6.2",
         "latest_tag": "v0.6.2",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/anomalybench/tree/v0.6.2",
-        "observed_at": "2026-12-29T07:15:11.769657+00:00"
+        "observed_at": "2026-12-30T06:37:02.856982+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.572489+00:00",
@@ -2240,16 +2247,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/barlow-twins-tabular-representation-learning/actions/runs/25368440193",
-        "ci_updated_at": "2026-12-02T04:49:24+00:00",
+        "ci_state": "none",
+        "ci_url": null,
+        "ci_updated_at": null,
         "latest_activity_at": "2026-05-05T09:27:24+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:47.684439+00:00"
+        "observed_at": "2026-12-30T06:37:03.515804+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.617983+00:00",
@@ -2344,7 +2351,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:12.841776+00:00"
+        "observed_at": "2026-12-30T06:37:03.749759+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.624880+00:00",
@@ -2964,15 +2971,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/brw-fpt/actions/runs/52373278259",
-        "ci_updated_at": "2026-12-28T19:54:51+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/brw-fpt/actions/runs/52695418046",
+        "ci_updated_at": "2026-12-30T06:33:03+00:00",
         "latest_activity_at": "2026-12-28T15:08:47+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:48.551127+00:00"
+        "observed_at": "2026-12-30T06:37:04.295937+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.649870+00:00",
@@ -3445,15 +3452,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/causal-uplift-marketing-campaign/actions/runs/51267458587",
-        "ci_updated_at": "2026-12-23T06:37:33+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/causal-uplift-marketing-campaign/actions/runs/52653051730",
+        "ci_updated_at": "2026-12-30T01:17:32+00:00",
         "latest_activity_at": "2026-10-30T11:51:06+00:00",
         "latest_release": "v0.6.0",
         "latest_release_at": "2026-10-30T10:40:57+00:00",
         "latest_release_url": "https://github.com/DiogoRibeiro7/causal-uplift-marketing-campaign/releases/tag/v0.6.0",
         "latest_tag": "v0.6.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/causal-uplift-marketing-campaign/tree/v0.6.0",
-        "observed_at": "2026-12-29T20:01:48.978037+00:00"
+        "observed_at": "2026-12-30T06:37:04.678865+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -4041,7 +4048,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:15.229841+00:00"
+        "observed_at": "2026-12-30T06:37:05.365414+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.720248+00:00",
@@ -4124,7 +4131,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:15.206369+00:00"
+        "observed_at": "2026-12-30T06:37:05.297660+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.724396+00:00",
@@ -4297,16 +4304,16 @@
             "url": "https://github.com/DiogoRibeiro7/clinic-forecasting-platform/pull/37"
           }
         ],
-        "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/clinic-forecasting-platform/actions/runs/52535730576",
-        "ci_updated_at": "2026-12-29T13:58:20+00:00",
+        "ci_state": "cancelled",
+        "ci_url": "https://github.com/DiogoRibeiro7/clinic-forecasting-platform/actions/runs/52653741887",
+        "ci_updated_at": "2026-12-30T02:16:10+00:00",
         "latest_activity_at": "2026-12-10T17:43:41+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:50.081263+00:00"
+        "observed_at": "2026-12-30T06:37:05.492409+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -4338,15 +4345,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/clinical-prediction-simstudy/actions/runs/52251763757",
-        "ci_updated_at": "2026-12-28T07:54:56+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/clinical-prediction-simstudy/actions/runs/52251763594",
+        "ci_updated_at": "2026-12-28T07:55:08+00:00",
         "latest_activity_at": "2025-10-11T19:14:24+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:50.019776+00:00"
+        "observed_at": "2026-12-30T06:37:05.537153+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.741305+00:00",
@@ -5423,15 +5430,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/cx-complaint-intelligence/actions/runs/51059297792",
-        "ci_updated_at": "2026-12-22T12:38:26+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/cx-complaint-intelligence/actions/runs/52635599523",
+        "ci_updated_at": "2026-12-29T23:20:35+00:00",
         "latest_activity_at": "2026-10-29T05:52:12+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:51.498516+00:00"
+        "observed_at": "2026-12-30T06:37:06.834934+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.837159+00:00",
@@ -6094,7 +6101,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:18.367448+00:00"
+        "observed_at": "2026-12-30T06:37:07.408751+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.866502+00:00",
@@ -6573,15 +6580,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/diffml/actions/runs/51043756946",
-        "ci_updated_at": "2026-12-22T11:18:09+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/diffml/actions/runs/52633276582",
+        "ci_updated_at": "2026-12-29T23:05:41+00:00",
         "latest_activity_at": "2026-11-04T18:37:04+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:53.250935+00:00"
+        "observed_at": "2026-12-30T06:37:07.891463+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -7027,7 +7034,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:19.624641+00:00"
+        "observed_at": "2026-12-30T06:37:08.427120+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.928167+00:00",
@@ -7067,7 +7074,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:19.541218+00:00"
+        "observed_at": "2026-12-30T06:37:08.343087+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.933483+00:00",
@@ -7738,7 +7745,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:20.570242+00:00"
+        "observed_at": "2026-12-30T06:37:09.102563+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -7928,16 +7935,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/ekaya-explore-app/actions/runs/52123536034",
-        "ci_updated_at": "2026-12-28T14:34:06+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/ekaya-explore-app/actions/runs/52611715581",
+        "ci_updated_at": "2026-12-29T20:54:15+00:00",
         "latest_activity_at": "2026-05-02T09:36:09+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:54.762994+00:00"
+        "observed_at": "2026-12-30T06:37:09.193918+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:17.999128+00:00",
@@ -8065,7 +8072,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:20.996450+00:00"
+        "observed_at": "2026-12-30T06:37:09.385689+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.016138+00:00",
@@ -9791,7 +9798,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:23.569297+00:00"
+        "observed_at": "2026-12-30T06:37:11.009510+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-10T21:29:00.147579+00:00",
@@ -9902,16 +9909,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/gdp-vs-social-outcomes-atlas/actions/runs/43575420770",
-        "ci_updated_at": "2026-11-15T08:21:14+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/gdp-vs-social-outcomes-atlas/actions/runs/52635004157",
+        "ci_updated_at": "2026-12-29T23:15:51+00:00",
         "latest_activity_at": "2026-05-17T18:38:06+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:57.213592+00:00"
+        "observed_at": "2026-12-30T06:37:11.407132+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.213287+00:00",
@@ -10882,7 +10889,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:24.904534+00:00"
+        "observed_at": "2026-12-30T06:37:12.016681+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.301199+00:00",
@@ -10930,7 +10937,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:24.906691+00:00"
+        "observed_at": "2026-12-30T06:37:12.289499+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.308181+00:00",
@@ -10962,15 +10969,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/healthcare-count-models-lab/actions/runs/51267558152",
-        "ci_updated_at": "2026-12-23T06:38:07+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/healthcare-count-models-lab/actions/runs/52653078485",
+        "ci_updated_at": "2026-12-30T01:17:33+00:00",
         "latest_activity_at": "2026-05-14T12:10:16+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:58.191737+00:00"
+        "observed_at": "2026-12-30T06:37:12.159270+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.315917+00:00",
@@ -11924,7 +11931,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:26.024510+00:00"
+        "observed_at": "2026-12-30T06:37:12.982622+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.438810+00:00",
@@ -12195,15 +12202,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/imbd_movies_data_analysis/actions/runs/43629441363",
-        "ci_updated_at": "2026-11-14T18:58:11+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/imbd_movies_data_analysis/actions/runs/52651077061",
+        "ci_updated_at": "2026-12-30T01:03:41+00:00",
         "latest_activity_at": "2026-09-27T11:32:26+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:59.367822+00:00"
+        "observed_at": "2026-12-30T06:37:13.253502+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.461423+00:00",
@@ -12283,7 +12290,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:26.544047+00:00"
+        "observed_at": "2026-12-30T06:37:13.339670+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.476539+00:00",
@@ -12365,15 +12372,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/imputation-methods/actions/runs/51259085075",
-        "ci_updated_at": "2026-12-23T05:46:20+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/imputation-methods/actions/runs/52652049877",
+        "ci_updated_at": "2026-12-30T01:10:50+00:00",
         "latest_activity_at": "2026-12-22T14:54:39+00:00",
         "latest_release": "v0.2.0",
         "latest_release_at": "2026-09-16T22:09:31+00:00",
         "latest_release_url": "https://github.com/DiogoRibeiro7/imputation-methods/releases/tag/v0.2.0",
         "latest_tag": "v0.2.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/imputation-methods/tree/v0.2.0",
-        "observed_at": "2026-12-29T07:15:26.749374+00:00"
+        "observed_at": "2026-12-30T06:37:13.388736+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-16T17:00:54.057987+00:00",
@@ -12455,15 +12462,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/imputation-methods/actions/runs/51259085075",
-        "ci_updated_at": "2026-12-23T05:46:20+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/imputation-methods/actions/runs/52652049877",
+        "ci_updated_at": "2026-12-30T01:10:50+00:00",
         "latest_activity_at": "2026-12-22T14:54:39+00:00",
         "latest_release": "v0.2.0",
         "latest_release_at": "2026-09-16T22:09:31+00:00",
         "latest_release_url": "https://github.com/DiogoRibeiro7/imputation-methods/releases/tag/v0.2.0",
         "latest_tag": "v0.2.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/imputation-showcase/tree/v0.2.0",
-        "observed_at": "2026-12-29T07:15:27.153645+00:00"
+        "observed_at": "2026-12-30T06:37:13.768077+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.484108+00:00",
@@ -12684,16 +12691,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/interpretable-appointment-no-show-risk/actions/runs/25234969066",
-        "ci_updated_at": "2026-12-01T10:01:03+00:00",
+        "ci_state": "none",
+        "ci_url": null,
+        "ci_updated_at": null,
         "latest_activity_at": "2026-05-01T21:58:49+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:01:59.998673+00:00"
+        "observed_at": "2026-12-30T06:37:13.690604+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.514847+00:00",
@@ -12765,15 +12772,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/interpretable-length-of-stay-risk/actions/runs/51266924665",
-        "ci_updated_at": "2026-12-23T06:34:07+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/interpretable-length-of-stay-risk/actions/runs/52653045308",
+        "ci_updated_at": "2026-12-30T01:17:08+00:00",
         "latest_activity_at": "2026-04-28T17:14:24+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:00.064561+00:00"
+        "observed_at": "2026-12-30T06:37:13.796147+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.530256+00:00",
@@ -12893,7 +12900,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:27.452869+00:00"
+        "observed_at": "2026-12-30T06:37:13.948225+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.553595+00:00",
@@ -13156,7 +13163,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:27.833204+00:00"
+        "observed_at": "2026-12-30T06:37:14.170449+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-16T17:00:54.077485+00:00",
@@ -13204,7 +13211,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:28.067759+00:00"
+        "observed_at": "2026-12-30T06:37:14.269519+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.600626+00:00",
@@ -13697,15 +13704,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/linear-algebra-with-python/actions/runs/51395401286",
-        "ci_updated_at": "2026-12-23T17:33:04+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/linear-algebra-with-python/actions/runs/52652728349",
+        "ci_updated_at": "2026-12-30T01:14:55+00:00",
         "latest_activity_at": "2026-12-23T17:34:11+00:00",
         "latest_release": "v0.2.0",
         "latest_release_at": "2026-07-23T08:51:10+00:00",
         "latest_release_url": "https://github.com/DiogoRibeiro7/linear-algebra-with-python/releases/tag/v0.2.0",
         "latest_tag": "v0.2.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/linear-algebra-with-python/tree/v0.2.0",
-        "observed_at": "2026-12-29T20:02:01.273962+00:00"
+        "observed_at": "2026-12-30T06:37:14.898925+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.681424+00:00",
@@ -14766,7 +14773,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:30.132817+00:00"
+        "observed_at": "2026-12-30T06:37:16.114415+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.851499+00:00",
@@ -14959,7 +14966,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/ml-portfolio-showcase/releases/tag/v0.1.0",
         "latest_tag": "v0.1.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/ml-portfolio-showcase/tree/v0.1.0",
-        "observed_at": "2026-12-29T07:15:30.518711+00:00"
+        "observed_at": "2026-12-30T06:37:16.241681+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.860420+00:00",
@@ -15204,7 +15211,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:30.849468+00:00"
+        "observed_at": "2026-12-30T06:37:16.442268+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -15341,7 +15348,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:30.924175+00:00"
+        "observed_at": "2026-12-30T06:37:16.655337+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.905180+00:00",
@@ -15541,7 +15548,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:31.222258+00:00"
+        "observed_at": "2026-12-30T06:37:16.714355+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.950353+00:00",
@@ -15621,7 +15628,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:31.476522+00:00"
+        "observed_at": "2026-12-30T06:37:16.812531+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:18.968418+00:00",
@@ -15831,7 +15838,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:31.684884+00:00"
+        "observed_at": "2026-12-30T06:37:17.028693+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.005187+00:00",
@@ -16601,7 +16608,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:32.873120+00:00"
+        "observed_at": "2026-12-30T06:37:17.868456+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.147037+00:00",
@@ -16765,7 +16772,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:33.191142+00:00"
+        "observed_at": "2026-12-30T06:37:17.977028+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.175959+00:00",
@@ -16805,7 +16812,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:33.010361+00:00"
+        "observed_at": "2026-12-30T06:37:18.021679+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.185556+00:00",
@@ -16956,16 +16963,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "pending",
+        "ci_state": "cancelled",
         "ci_url": "https://github.com/DiogoRibeiro7/ocrt-python/actions/runs/52404612408",
-        "ci_updated_at": "2026-12-28T23:03:08+00:00",
+        "ci_updated_at": "2026-12-29T23:03:11+00:00",
         "latest_activity_at": "2025-10-13T12:30:04+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:33.298816+00:00"
+        "observed_at": "2026-12-30T06:37:18.004279+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.224932+00:00",
@@ -17367,7 +17374,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:33.874190+00:00"
+        "observed_at": "2026-12-30T06:37:18.419951+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.288159+00:00",
@@ -17845,15 +17852,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/peak_detection/actions/runs/52442235086",
-        "ci_updated_at": "2026-12-29T03:36:20+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/peak_detection/actions/runs/52657754054",
+        "ci_updated_at": "2026-12-30T01:50:00+00:00",
         "latest_activity_at": "2026-03-13T22:00:31+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:34.488815+00:00"
+        "observed_at": "2026-12-30T06:37:18.915765+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.379422+00:00",
@@ -18462,7 +18469,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/pinn-rk/releases/tag/v0.6.0",
         "latest_tag": "v0.6.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/pinn-rk/tree/v0.6.0",
-        "observed_at": "2026-12-29T07:15:35.303935+00:00"
+        "observed_at": "2026-12-30T06:37:19.350744+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -18753,15 +18760,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/porto-lisbon-uhi-exposure/actions/runs/51281028130",
-        "ci_updated_at": "2026-12-23T07:57:47+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/porto-lisbon-uhi-exposure/actions/runs/52654411859",
+        "ci_updated_at": "2026-12-30T01:26:59+00:00",
         "latest_activity_at": "2026-08-23T07:57:15+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:07.007867+00:00"
+        "observed_at": "2026-12-30T06:37:19.786262+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -19413,15 +19420,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/portugal-investment-analysis/actions/runs/51273220000",
-        "ci_updated_at": "2026-12-23T07:11:52+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/portugal-investment-analysis/actions/runs/52653624561",
+        "ci_updated_at": "2026-12-30T01:21:24+00:00",
         "latest_activity_at": "2026-06-26T22:11:34+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:07.886149+00:00"
+        "observed_at": "2026-12-30T06:37:20.560383+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.611789+00:00",
@@ -19593,7 +19600,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/portugal-pension-boundaries/releases/tag/v1.0.0",
         "latest_tag": "v1.0.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/portugal-pension-boundaries/tree/v1.0.0",
-        "observed_at": "2026-12-29T07:15:36.725960+00:00"
+        "observed_at": "2026-12-30T06:37:20.664680+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.633435+00:00",
@@ -19633,7 +19640,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:36.907778+00:00"
+        "observed_at": "2026-12-30T06:37:20.680888+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T14:31:46.034191+00:00",
@@ -20010,7 +20017,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/portuNLP/releases/tag/v1.8.0",
         "latest_tag": "v1.8.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/portuNLP/tree/v1.8.0",
-        "observed_at": "2026-12-29T07:15:37.357343+00:00"
+        "observed_at": "2026-12-30T06:37:21.114314+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.698995+00:00",
@@ -20090,7 +20097,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:37.453802+00:00"
+        "observed_at": "2026-12-30T06:37:21.091654+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.721024+00:00",
@@ -20170,7 +20177,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:37.547820+00:00"
+        "observed_at": "2026-12-30T06:37:21.128858+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.732044+00:00",
@@ -20324,16 +20331,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/probabilistic-demand-forecasting-m5/actions/runs/51055485251",
-        "ci_updated_at": "2026-12-23T12:18:21+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/probabilistic-demand-forecasting-m5/actions/runs/52669247620",
+        "ci_updated_at": "2026-12-30T03:14:06+00:00",
         "latest_activity_at": "2026-05-02T08:32:15+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:08.982363+00:00"
+        "observed_at": "2026-12-30T06:37:21.322534+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.765201+00:00",
@@ -20581,13 +20588,13 @@
         "ci_state": "none",
         "ci_url": null,
         "ci_updated_at": null,
-        "latest_activity_at": "2026-12-29T07:15:51+00:00",
+        "latest_activity_at": "2026-12-29T20:02:20+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:10.180507+00:00"
+        "observed_at": "2026-12-30T06:37:22.422621+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -20667,7 +20674,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:38.264759+00:00"
+        "observed_at": "2026-12-30T06:37:21.700327+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.843846+00:00",
@@ -20946,7 +20953,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:38.496931+00:00"
+        "observed_at": "2026-12-30T06:37:21.898860+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.866387+00:00",
@@ -21185,7 +21192,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/pygeostats/releases/tag/v0.1.0a2",
         "latest_tag": "v0.1.0a2",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/pygeostats/tree/v0.1.0a2",
-        "observed_at": "2026-12-29T07:15:39.083618+00:00"
+        "observed_at": "2026-12-30T06:37:22.368917+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-12T15:34:12.010452+00:00",
@@ -21261,7 +21268,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/pygeostats/releases/tag/v0.1.0a2",
         "latest_tag": "v0.1.0a2",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/pyspatialstats/tree/v0.1.0a2",
-        "observed_at": "2026-12-29T07:15:39.459760+00:00"
+        "observed_at": "2026-12-30T06:37:22.708705+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.911998+00:00",
@@ -21341,7 +21348,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:39.027918+00:00"
+        "observed_at": "2026-12-30T06:37:22.361625+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.934928+00:00",
@@ -21421,7 +21428,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:39.295039+00:00"
+        "observed_at": "2026-12-30T06:37:22.469660+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.957874+00:00",
@@ -21683,7 +21690,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:39.567213+00:00"
+        "observed_at": "2026-12-30T06:37:22.759842+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:19.980857+00:00",
@@ -22078,7 +22085,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:40.203914+00:00"
+        "observed_at": "2026-12-30T06:37:23.121594+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.050758+00:00",
@@ -22444,16 +22451,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/RelRust/actions/runs/52329899331",
-        "ci_updated_at": "2026-12-28T15:49:30+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/RelRust/actions/runs/52659128857",
+        "ci_updated_at": "2026-12-30T02:00:14+00:00",
         "latest_activity_at": "2025-10-13T12:26:50+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:11.641094+00:00"
+        "observed_at": "2026-12-30T06:37:23.509240+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.158202+00:00",
@@ -22544,7 +22551,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:40.867106+00:00"
+        "observed_at": "2026-12-30T06:37:23.703776+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-16T17:00:54.098607+00:00",
@@ -22929,7 +22936,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:41.466362+00:00"
+        "observed_at": "2026-12-30T06:37:24.185154+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-16T17:00:54.117680+00:00",
@@ -23238,7 +23245,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/safe-dependabot/releases/tag/v1.1.1",
         "latest_tag": "v1.1.1",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/safe-dependabot/tree/v1.1.1",
-        "observed_at": "2026-12-29T07:15:42.018148+00:00"
+        "observed_at": "2026-12-30T06:37:24.618555+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-26T16:26:15.196615+00:00",
@@ -24246,7 +24253,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:43.119626+00:00"
+        "observed_at": "2026-12-30T06:37:25.294833+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.436251+00:00",
@@ -24443,16 +24450,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/showcase-lab-data-engineering/actions/runs/51861358536",
-        "ci_updated_at": "2026-12-26T23:02:39+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/showcase-lab-data-engineering/actions/runs/52624901003",
+        "ci_updated_at": "2026-12-29T22:11:58+00:00",
         "latest_activity_at": "2025-09-02T22:29:53+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:43.199602+00:00"
+        "observed_at": "2026-12-30T06:37:25.456000+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.478799+00:00",
@@ -24850,7 +24857,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:43.713500+00:00"
+        "observed_at": "2026-12-30T06:37:25.818839+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.582852+00:00",
@@ -24977,15 +24984,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/sp500-under20-dashboard/actions/runs/52424557934",
-        "ci_updated_at": "2026-12-29T01:22:32+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/sp500-under20-dashboard/actions/runs/52632011368",
+        "ci_updated_at": "2026-12-29T22:56:49+00:00",
         "latest_activity_at": "2026-12-08T05:55:01+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:44.004515+00:00"
+        "observed_at": "2026-12-30T06:37:25.894604+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.622235+00:00",
@@ -25105,7 +25112,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:44.334769+00:00"
+        "observed_at": "2026-12-30T06:37:26.140341+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.662082+00:00",
@@ -25139,16 +25146,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "pending",
-        "ci_url": "https://github.com/DiogoRibeiro7/sparseconformal/actions/runs/52393321541",
-        "ci_updated_at": "2026-12-28T21:52:23+00:00",
+        "ci_state": "cancelled",
+        "ci_url": "https://github.com/DiogoRibeiro7/sparseconformal/actions/runs/52393321519",
+        "ci_updated_at": "2026-12-29T21:52:26+00:00",
         "latest_activity_at": "2025-08-27T22:37:56+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:14.843885+00:00"
+        "observed_at": "2026-12-30T06:37:26.219874+00:00"
       },
       "current_pr": null,
       "created_at": null,
@@ -25228,7 +25235,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:44.547095+00:00"
+        "observed_at": "2026-12-30T06:37:26.341665+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.688642+00:00",
@@ -25602,16 +25609,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/storm-risk-lab/actions/runs/25368681039",
-        "ci_updated_at": "2026-12-02T04:53:58+00:00",
+        "ci_state": "none",
+        "ci_url": null,
+        "ci_updated_at": null,
         "latest_activity_at": "2026-05-05T09:32:51+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:15.298815+00:00"
+        "observed_at": "2026-12-30T06:37:26.677826+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.795975+00:00",
@@ -25798,14 +25805,14 @@
         ],
         "ci_state": "passing",
         "ci_url": "https://github.com/DiogoRibeiro7/streaming-lakehouse-lab/actions/runs/36825292376",
-        "ci_updated_at": "2026-10-01T06:33:41+00:00",
+        "ci_updated_at": "2026-12-30T06:33:56+00:00",
         "latest_activity_at": "2026-10-01T06:33:16+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:15.598435+00:00"
+        "observed_at": "2026-12-30T06:37:26.893780+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.809752+00:00",
@@ -26129,7 +26136,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:45.691472+00:00"
+        "observed_at": "2026-12-30T06:37:27.161947+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.892125+00:00",
@@ -26457,7 +26464,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:46.236711+00:00"
+        "observed_at": "2026-12-30T06:37:27.806423+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.974620+00:00",
@@ -26489,15 +26496,15 @@
       "operational": {
         "open_pull_requests": [],
         "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/temporal-graph-fraud-detection-elliptic/actions/runs/51267980852",
-        "ci_updated_at": "2026-12-23T06:40:29+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/temporal-graph-fraud-detection-elliptic/actions/runs/52653263437",
+        "ci_updated_at": "2026-12-30T01:18:29+00:00",
         "latest_activity_at": "2026-09-04T10:27:00+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:16.458179+00:00"
+        "observed_at": "2026-12-30T06:37:27.677726+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:20.988365+00:00",
@@ -27020,16 +27027,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/tmle-missingness-sim/actions/runs/51044110112",
-        "ci_updated_at": "2026-12-23T11:19:12+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/tmle-missingness-sim/actions/runs/52682197093",
+        "ci_updated_at": "2026-12-30T04:51:52+00:00",
         "latest_activity_at": "2026-03-06T15:21:22+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:17.412868+00:00"
+        "observed_at": "2026-12-30T06:37:28.258684+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.149406+00:00",
@@ -27117,15 +27124,15 @@
           }
         ],
         "ci_state": "passing",
-        "ci_url": "https://github.com/DiogoRibeiro7/torch-namo-optim/actions/runs/51262408636",
-        "ci_updated_at": "2026-12-23T06:06:57+00:00",
+        "ci_url": "https://github.com/DiogoRibeiro7/torch-namo-optim/actions/runs/52691880488",
+        "ci_updated_at": "2026-12-30T06:07:08+00:00",
         "latest_activity_at": "2026-10-15T14:44:06+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:47.343422+00:00"
+        "observed_at": "2026-12-30T06:37:28.401696+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.178075+00:00",
@@ -27247,16 +27254,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/ts-semantic-search-api/actions/runs/51879939446",
-        "ci_updated_at": "2026-12-27T01:50:27+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/ts-semantic-search-api/actions/runs/52640820205",
+        "ci_updated_at": "2026-12-29T23:54:07+00:00",
         "latest_activity_at": "2025-06-24T08:19:08+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:47.496216+00:00"
+        "observed_at": "2026-12-30T06:37:28.630470+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.207193+00:00",
@@ -27344,7 +27351,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/tscv-vision/releases/tag/v0.4.0",
         "latest_tag": "v0.4.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/tscv-vision/tree/v0.4.0",
-        "observed_at": "2026-12-29T07:15:47.584472+00:00"
+        "observed_at": "2026-12-30T06:37:28.612122+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.236425+00:00",
@@ -27495,16 +27502,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "cancelled",
-        "ci_url": "https://github.com/DiogoRibeiro7/typescript-etl-pipeline/actions/runs/51878343795",
-        "ci_updated_at": "2026-12-27T01:35:43+00:00",
+        "ci_state": "pending",
+        "ci_url": "https://github.com/DiogoRibeiro7/typescript-etl-pipeline/actions/runs/52639316002",
+        "ci_updated_at": "2026-12-29T23:44:08+00:00",
         "latest_activity_at": "2025-06-19T21:35:47+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:47.885854+00:00"
+        "observed_at": "2026-12-30T06:37:28.852111+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.280202+00:00",
@@ -27623,16 +27630,16 @@
       },
       "operational": {
         "open_pull_requests": [],
-        "ci_state": "failing",
-        "ci_url": "https://github.com/DiogoRibeiro7/unsupervised-predictive-maintenance-cmapss/actions/runs/25368698096",
-        "ci_updated_at": "2026-12-01T23:44:13+00:00",
+        "ci_state": "cancelled",
+        "ci_url": "https://github.com/DiogoRibeiro7/unsupervised-predictive-maintenance-cmapss/actions/runs/25368697725",
+        "ci_updated_at": "2026-12-02T04:54:00+00:00",
         "latest_activity_at": "2026-05-05T09:33:13+00:00",
         "latest_release": null,
         "latest_release_at": null,
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T20:02:18.188520+00:00"
+        "observed_at": "2026-12-30T06:37:28.994742+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.309452+00:00",
@@ -27951,7 +27958,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:48.727475+00:00"
+        "observed_at": "2026-12-30T06:37:29.382442+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.383444+00:00",
@@ -28748,7 +28755,7 @@
         "latest_release_url": "https://github.com/DiogoRibeiro7/workflow-call-impact/releases/tag/v0.2.0",
         "latest_tag": "v0.2.0",
         "latest_tag_url": "https://github.com/DiogoRibeiro7/workflow-call-impact/tree/v0.2.0",
-        "observed_at": "2026-12-29T07:15:49.768668+00:00"
+        "observed_at": "2026-12-30T06:37:30.121784+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-26T16:26:15.233013+00:00",
@@ -28868,7 +28875,7 @@
         "latest_release_url": null,
         "latest_tag": null,
         "latest_tag_url": null,
-        "observed_at": "2026-12-29T07:15:49.857041+00:00"
+        "observed_at": "2026-12-30T06:37:30.400716+00:00"
       },
       "current_pr": null,
       "created_at": "2026-09-09T10:08:21.595684+00:00",
